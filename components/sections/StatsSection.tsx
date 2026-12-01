@@ -32,7 +32,7 @@ export default function StatsSection() {
 
         {/* Stats grid */}
         <div className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/[0.06] bg-white/[0.04] md:grid-cols-4">
-          {stats.map((stat, i) => (
+          {stats.map((stat) => (
             <div
               key={stat.label}
               className="group relative flex flex-col items-center justify-center px-6 py-10 text-center transition-colors duration-300 hover:bg-primary/[0.07]"
