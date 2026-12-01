@@ -19,7 +19,7 @@ const fundingItems = [
   {
     amount: "₦1M+",
     title: "Runs a full league season",
-    body: "Venue bookings, referee fees, logistics, media coverage, and end-of-season awards for all 6 competing teams.",
+    body: "Venue bookings, referee fees, logistics, media coverage, and end-of-season awards for all 8 competing teams.",
   },
 ];
 
@@ -28,7 +28,7 @@ const tiers = [
     level: "BRONZE",
     levelColor: "text-[#cd7f32]",
     title: "Community Partner",
-    impact: "Your contribution covers match day logistics for one full round of fixtures — keeping the league running for all 6 teams.",
+    impact: "Your contribution covers match day logistics for one full round of fixtures — keeping the league running for all 8 teams.",
     benefits: [
       "Logo on TFP website Sponsors page",
       "Social media feature post",
@@ -131,11 +131,11 @@ export default function SponsorsPage() {
                 Across Oyo State, there are hundreds of teenagers with the skill, drive, and hunger to make it in football. Most will never get the chance — not because they aren&apos;t good enough, but because no one invested in the infrastructure around them.
               </p>
               <p className="mt-4 font-sans text-sm leading-relaxed text-muted">
-                TFP exists to close that gap. Since our first season, we&apos;ve developed 105 players, run 100+ matches, and helped young talents earn trials with professional clubs. Every one of those outcomes had a cost. Sponsors like you made them possible.
+                TFP exists to close that gap. Since our first season, we&apos;ve developed 106 players, run 100+ matches, and helped young talents earn trials with professional clubs. Every one of those outcomes had a cost. Sponsors like you made them possible.
               </p>
 
               <div className="mt-8 grid grid-cols-3 gap-4 border-t border-gray-100 pt-8">
-                {[["105", "Players"], ["100+", "Matches"], ["3", "Seasons"]].map(([v, l]) => (
+                {[["106", "Players"], ["100+", "Matches"], ["3", "Seasons"]].map(([v, l]) => (
                   <div key={l}>
                     <p className="font-display text-3xl text-primary">{v}</p>
                     <p className="mt-1 font-sans text-xs text-muted">{l}</p>

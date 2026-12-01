@@ -1,6 +1,6 @@
 const stats = [
-  { value: "105",   label: "Players",       description: "Young athletes in the programme" },
-  { value: "20+",   label: "Teams",         description: "Clubs competing across Oyo State" },
+  { value: "106",   label: "Players",       description: "Young athletes in the programme" },
+  { value: "8",   label: "Teams",         description: "Clubs competing across Oyo State" },
   { value: "3",     label: "Seasons",       description: "Completed seasons since 2023" },
   { value: "100+",  label: "Matches",       description: "Fixtures played across all seasons" },
 ];

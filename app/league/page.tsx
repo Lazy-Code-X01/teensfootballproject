@@ -88,7 +88,7 @@ export default function LeaguePage() {
             AFIJIO
           </h1>
           <p className="mt-4 font-sans text-sm leading-relaxed text-white/60 md:text-base">
-            TFP&apos;s official football league — 6 competitive teams, structured fixtures, and a full season of real matches.
+            TFP&apos;s official football league — 8 competitive teams, structured fixtures, and a full season of real matches.
           </p>
         </div>
       </section>
@@ -105,14 +105,14 @@ export default function LeaguePage() {
                 WHAT IS AFIJIO?
               </h2>
               <p className="mt-6 font-sans text-sm leading-relaxed text-muted">
-                Afijio is the competitive football league that operates under the TFP umbrella. While TFP sets the vision for youth football development in Nigeria, Afijio is where that vision plays out on the pitch — with 6 active teams, a full season calendar, and real competitive football for young players.
+                Afijio is the competitive football league that operates under the TFP umbrella. While TFP sets the vision for youth football development in Nigeria, Afijio is where that vision plays out on the pitch — with 8 active teams, a full season calendar, and real competitive football for young players.
               </p>
               <p className="mt-4 font-sans text-sm leading-relaxed text-muted">
                 Every fixture, every result, every goal scored in Afijio is a step towards TFP&apos;s bigger mission: building Nigeria&apos;s next generation of football talent.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-4">
-              {[["6", "Competing Teams"], ["3", "Seasons Run"], ["100+", "Matches Played"], ["105", "Players Developed"]].map(([v, l]) => (
+              {[["8", "Competing Teams"], ["3", "Seasons Run"], ["100+", "Matches Played"], ["106", "Players Developed"]].map(([v, l]) => (
                 <div key={l} className="rounded-2xl bg-dark p-6">
                   <p className="font-display text-4xl text-primary">{v}</p>
                   <p className="mt-1 font-sans text-xs text-muted">{l}</p>

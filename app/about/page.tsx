@@ -49,8 +49,8 @@ const steps = [
 ];
 
 const stats = [
-  { value: "105", label: "Players Developed" },
-  { value: "20+",  label: "Active Teams" },
+  { value: "106", label: "Players Developed" },
+  { value: "8",  label: "Active Teams" },
   { value: "3",    label: "Seasons Completed" },
   { value: "100+", label: "Matches Played" },
 ];
